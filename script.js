@@ -376,7 +376,11 @@ const events = [
     { title: '사춘기', actor: '전하영', start: '2027-01-02', time: '15:00', color: '#79A84E', memo: '페어폴라데이' },
     { title: '사춘기', actor: '전하영', start: '2027-01-03', time: '14:00', color: '#79A84E', memo: '페어폴라데이' },
     { title: '사춘기', actor: '전하영', start: '2027-01-06', time: '16:00', color: '#79A84E', memo: '멜로디카드 증정' },
+    { title: '사춘기', actor: '전하영', start: '2027-01-08', time: '16:00', color: '#79A84E', memo: '' },
     { title: '사춘기', actor: '전하영', start: '2027-01-10', time: '14:00', color: '#79A84E', memo: '멜로디카드 증정' },
+    { title: '사춘기', actor: '전하영', start: '2027-01-15', time: '16:00', color: '#79A84E', memo: '' },
+    { title: '사춘기', actor: '전하영', start: '2027-01-16', time: '19:00', color: '#79A84E', memo: '' },
+    { title: '사춘기', actor: '전하영', start: '2027-01-22', time: '16:00', color: '#79A84E', memo: '' },
 
     // 박세미 - 광화문연가 (지방 투어)
     { title: '뮤지컬 광화문연가', actor: '박세미', start: '2027-01-03', time: '14:00', color: '#9B7BB8', memo: '수원 경기아트센터' },
