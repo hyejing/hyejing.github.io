@@ -404,6 +404,14 @@ const events = [
     { title: '뮤지컬 이상한 변호사 우영우', actor: '박세미', start: '2027-02-04', time: '19:30', color: '#9B7BB8', memo: '티켓링크 1975 씨어터' },
     { title: '뮤지컬 이상한 변호사 우영우', actor: '박세미', start: '2027-02-06', time: '18:00', color: '#9B7BB8', memo: '티켓링크 1975 씨어터' },
 
+    // 전하영 - 화이트클로버
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-02', time: '20:00', color: '#79A84E', memo: '' },
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-05', time: '20:00', color: '#79A84E', memo: '' },
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-09', time: '14:00', color: '#79A84E', memo: '' },
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-10', time: '20:00', color: '#79A84E', memo: '' },
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-12', time: '20:00', color: '#79A84E', memo: '' },
+    { title: '화이트클로버', actor: '전하영', start: '2027-02-14', time: '14:00', color: '#79A84E', memo: '' },
+
     // ===== 오유민 =====
     // 까라마조프의 자매들
     { title: '까라마조프의 자매들', actor: '오유민', start: '2026-09-09', time: '20:00', color: '#3B6FB6', memo: '' },
