@@ -453,6 +453,16 @@ const events = [
     { title: '뮤지컬 이끼숲', actor: '오유민', start: '2026-11-22', time: '18:00', color: '#3B6FB6', memo: '' },
 ];
 
+// 데뷔 기념일 (매년 자동 생성, 2040년까지)
+[
+    { actor: '박세미', md: '01-27', year: 2011, color: '#9B7BB8' },
+    { actor: '박규리', md: '03-29', year: 2007, color: '#D4896A' }
+].forEach(d => {
+    for (let y = 2026; y <= 2040; y++) {
+        events.push({ title: `${d.actor} 데뷔 ${y - d.year}주년`, actor: d.actor, start: `${y}-${d.md}`, time: '', color: d.color, memo: '' });
+    }
+});
+
 // ===== 페이지별 표시 배우 =====
 // index.html은 전체(규리·세미·하영), umin/은 window로 지정(세미·하영·유민)
 const VISIBLE_ACTORS = window.VISIBLE_ACTORS || null;
