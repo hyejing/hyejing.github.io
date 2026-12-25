@@ -455,11 +455,11 @@ const events = [
 
 // 데뷔 기념일 (매년 자동 생성, 2040년까지)
 [
-    { actor: '박세미', md: '01-27', year: 2011, color: '#9B7BB8' },
-    { actor: '박규리', md: '03-29', year: 2007, color: '#D4896A' }
+    { actor: '박세미', group: '쥬얼리', md: '01-27', year: 2011, color: '#9B7BB8' },
+    { actor: '박규리', group: '카라', md: '03-29', year: 2007, color: '#D4896A' }
 ].forEach(d => {
     for (let y = 2026; y <= 2040; y++) {
-        events.push({ title: `${d.actor} 데뷔 ${y - d.year}주년`, actor: d.actor, start: `${y}-${d.md}`, time: '', color: d.color, memo: '' });
+        events.push({ title: `${d.group} 데뷔 ${y - d.year}주년`, actor: d.actor, start: `${y}-${d.md}`, time: '', color: d.color, memo: '' });
     }
 });
 
